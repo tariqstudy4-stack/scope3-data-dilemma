@@ -171,6 +171,38 @@ are stored.
   alongside. `gsd_sweep2.py` tests sensitivity to the GSD across 1.2-10.0 for both
   conventions.
 
+## Notes on the Supplementary Information
+
+Section S9 of the Supplementary Information prints some file names without their
+underscores. The files in this repository are named as follows.
+
+| Printed in SI Section S9 | File in this repository |
+|---|---|
+| `code/buildmatrices.py` | `code/build_matrices.py` |
+| `code/verifyall.py` | `code/verify_all.py` |
+| `data/results400<k>.json` | `data/results_400_<k>.json` (written by `code/experiments2.py`, not stored) |
+| `code/summarizemain.py` | `code/summarize_main.py` |
+| `data/summarymain.json` | `data/summary_main.json` |
+| `figures/makefig1.py` to `makefig4.py`, `makefigS1.py`, `makefigS2.py` | `figures/make_fig1.py` to `make_fig4.py`, `make_figS1.py`, `make_figS2.py` |
+| `figures/fig1framework.png`, `figS1cascade.png` | `figures/fig1_framework.png`, `figS1_cascade.png` |
+| `code/checkaffinenoise.py` | `code/check_affine_noise.py` |
+| `code/equalpdscheck.py`, `data/equalpdscheck.json` | `code/equal_pds_check.py`, `data/equal_pds_check.json` |
+| `code/equalpdsci.py`, `data/equalpdsci.csv` | `code/equal_pds_ci.py`, `data/equal_pds_ci.csv` |
+| `code/sensitivityanalysis.py`, `code/sensitivityvariants.py` | `code/sensitivity_analysis.py`, `code/sensitivity_variants.py` |
+| `code/pooledpdsbins.py`, `data/pooledpdsbins.json` | `code/pooled_pds_bins.py`, `data/pooled_pds_bins.json` |
+| `code/c29check.py`, `data/c29check.json` | `code/c29_check.py`, `data/c29_check.json` |
+| `code/calibrationcontrol.py`, `code/summarizecontrol.py` | `code/calibration_control.py`, `code/summarize_control.py` |
+| `data/calibrationcontrol.json`, `calibrationcontrolsummary.json` | `data/calibration_control.json` (written by `code/calibration_control.py`, not stored), `data/calibration_control_summary.json` |
+| `code/substituteoffset.py`, `data/substituteoffset.json` | `code/substitute_offset.py`, `data/substitute_offset.json` |
+| `code/chainingdepthcheck.py`, `data/chainingdepth.json` | `code/chaining_depth_check.py`, `data/chaining_depth.json` |
+| `code/gsdsweep2.py`, `data/gsdsweepext.json` | `code/gsd_sweep2.py`, `data/gsd_sweep_ext.json` |
+
+In the first paragraph of Section S9, the placeholder "(TIMING)" after
+`data/results_400_<k>.json` should read: about 4 minutes per indicator on one CPU
+core. The whole of `code/reproduce_all.sh` takes about 17 minutes with `JOBS=2` and
+about 25 minutes on one core (see Reproducing above); the time of each step is
+written to `logs/timing.log`.
+
 ## Declaration of AI use
 
 Declaration of Generative AI and AI-assisted technologies in the research process. During the preparation of this work, the author(s) used Claude (Anthropic) to run simulated multi-reviewer critiques of the manuscript before submission and after review, to help condense the manuscript to the conference's page limit, and to assist with language editing and reference checking. Claude was also used to support and organize  supplementary analysis scripts in this repository (`equal_pds_check.py`, `equal_pds_ci.py`, `pooled_pds_bins.py`, `sensitivity_analysis.py`, `sensitivity_variants.py`, `c29_check.py`, `calibration_control.py`, `summarize_main.py`, `summarize_control.py`, `substitute_offset.py`, `intervals.py` and `chaining_depth_check.py`) that address questions raised by reviewers, and to prepare the revised manuscript, the supplementary information and the response letter. All resulting suggestions, code and edits were evaluated by the author(s), who take full responsibility for the content of the publication and of this repository.
