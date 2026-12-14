@@ -1,6 +1,6 @@
 # The Scope 3 Data Dilemma: How Much Real Data Makes a Product Footprint Credible?
 
-Companion repository for the manuscript submitted to the 34th CIRP Conference on
+Companion repository for the manuscript accepted at the 34th CIRP Conference on
 Life Cycle Engineering (CIRP LCE 2027):
 
 > T. A. Khan, R. Kumar, V. Jayakumar, F. Cerdas, K. S. Sangwan, N. Khanna,
@@ -70,7 +70,7 @@ published EU-27 totals to within 0.001% for all four characterized indicators
 | `code/intervals.py` | (library) | Interval coverage and width with a tolerance for the zero-width interval at 100% participation; the mean-preserving lognormal convention as an exact affine rescaling of the draws |
 | `code/check_affine_noise.py` | console | Checks the affine rescaling against a direct recomputation (max relative difference 1.4e-8) |
 | `code/experiments2.py <indicator idx 0-3>` | `data/results_400_<idx>.json` (not stored in the repository) | Same grid at 400 seeds/condition, nested participant ordering shared across indicators and tier depths, plus a fourth (strategic/self-selected) adoption pattern; chunked per indicator so each chunk completes in one run (run times: `logs/timing.log` after `reproduce_all.sh`). Interval columns for both lognormal conventions (`coverage`, `coverage_m1`, `rel_width`, `rel_width_m1`) |
-| `code/summarize_main.py` | `data/summary_main.json` | Table 1, Figs. 2 and 4, Fig. S2: medians, coverage and width by indicator, pattern, depth and convention, from the 400-seed grid |
+| `code/summarize_main.py` | `data/summary_main.json` | Table 1, Figs. 2 and 4, Fig. S2, Table S5b: medians, coverage and width by indicator, pattern, depth and convention, from the 400-seed grid |
 | `code/equal_pds_check.py` | `data/equal_pds_check.json` | Equal-declared-PDS, cross-adoption-pattern comparison: re-plots accuracy against realized declared PDS (not raw participation rate) for random/flow/cluster, at 400 seeds/condition, converged chaining, to test whether flow-weighted's apparent accuracy advantage is genuine or a restatement of PDS itself |
 | `code/gsd_sweep.py`, `gsd_sweep2.py` | `data/gsd_sweep.json`, `gsd_sweep_ext.json` | Sensitivity of interval coverage to the assumed pedigree-style GSD (1.2-3.0, extended to 10.0), both lognormal conventions (`gsd_sweep2.py` is the source of Table S4) |
 | `code/strength_sweep.py` | `data/strength_sweep.json` | Self-selection strength sensitivity (gaming parameter λ) for the strategic adoption pattern discussed in Limitations |
